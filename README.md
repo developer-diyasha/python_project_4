@@ -14,6 +14,8 @@ A command-line application written in Python for storing and managing contacts. 
 - Confirmation before deleting a contact
 - Safe file handling: a missing or damaged data file does not crash the program
 
+<img width="671" height="777" alt="image" src="https://github.com/user-attachments/assets/f59b7e52-801d-4a1d-978e-73ce3a9feb76" />
+
 ## Requirements
 
 - Python 3.6 or newer
